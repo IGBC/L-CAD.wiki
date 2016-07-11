@@ -1,0 +1,1 @@
+L-CAD implements its simulations as a set of relational tables which together describe a graph. 
